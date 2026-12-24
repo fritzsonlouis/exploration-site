@@ -1,21 +1,11 @@
-# co1bd49bdae48c760fc1fd6f1
+# Space exploration landing page
 
-Quick start:
+A single-screen layout built around a space theme and a short invitation.
 
-```
-$ npm install
-$ npm start
-````
+[View index.html](index.html)
 
-Head over to https://vitejs.dev/ to learn more about using vite
-## About Scrimba
+The headline wraps one word in a `span` so the underline can be styled independently of the rest of the heading.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Frontend Developer Career Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+Run `npm install` and `npm start` from the project folder, then open the local address printed by Vite.
 
-- [Our courses](https://scrimba.com/allcourses)
-- [The Frontend Career Path](https://scrimba.com/learn/frontend)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
-Happy Coding!
+Based on a [Scrimba](https://scrimba.com/) exercise.
